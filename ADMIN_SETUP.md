@@ -1,6 +1,6 @@
 # Menyiapkan panel admin Batik Tilung
 
-Panel berada di `/admin/`. Situs menggunakan Cloudflare Worker dengan static assets di `public/`; `wrangler.jsonc` menghubungkan D1, R2, dan route API. Wrangler Builds dapat membuat binding database dan bucket saat deploy jika akun mengizinkannya.
+Panel berada di `/admin/`. Situs menggunakan Cloudflare Worker dengan static assets di `public/`; `wrangler.jsonc` menghubungkan D1, R2, dan route API. Deploy dengan `npx wrangler deploy --config wrangler.jsonc`, bukan uploader aset langsung.
 
 ## 1. Buat database konten
 
@@ -12,8 +12,9 @@ Konten awal otomatis dibaca dari `public/content/site.json`. Setelah pertama kal
 
 ## 2. Siapkan penyimpanan gambar
 
-1. Deploy Worker dari repo. Konfigurasi `wrangler.jsonc` meminta bucket binding bernama `SITE_MEDIA`; Wrangler akan mencoba membuat resource tersebut.
-2. Jika akun tidak mengizinkan Wrangler membuat bucket otomatis, buat bucket di Cloudflare Dashboard dan isi `bucket_name` pada binding `SITE_MEDIA` di `wrangler.jsonc`.
+1. Aktifkan R2 dari Cloudflare Dashboard jika belum aktif. Aktivasi mungkin meminta metode pembayaran.
+2. Buat bucket bernama `tesweb-media` di R2. Binding `SITE_MEDIA` di `wrangler.jsonc` sudah menunjuk ke bucket tersebut.
+3. Deploy ulang Worker dengan `npx wrangler deploy --config wrangler.jsonc`.
 
 Upload menerima JPG, PNG, atau WebP sampai 8 MB. Gambar yang tersimpan akan tersedia melalui URL `/media/...`.
 
