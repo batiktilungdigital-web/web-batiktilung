@@ -182,6 +182,7 @@ img {
 
 .nav {
     display: flex;
+    position: relative;
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
@@ -189,7 +190,34 @@ img {
 }
 
 .logo {
-    width: 150px;
+    width: var(--logo-width, 150px);
+}
+
+.nav[data-logo-position="center"] {
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.nav[data-logo-position="center"] > a:first-child,
+.nav[data-logo-position="center"] nav {
+    flex-basis: 100%;
+    justify-content: center;
+}
+
+.nav[data-logo-position="center"] > a:first-child {
+    display: flex;
+}
+
+.nav[data-logo-position="right"] > a:first-child {
+    order: 3;
+}
+
+.nav[data-logo-position="right"] nav {
+    order: 2;
+}
+
+.nav[data-logo-position="right"] > a:last-child {
+    order: 1;
 }
 
 .nav nav {
@@ -655,10 +683,6 @@ footer .wrap {
 @media (min-width: 760px) {
     .nav nav {
         display: flex;
-    }
-
-    .logo {
-        width: 180px;
     }
 
     .hg {

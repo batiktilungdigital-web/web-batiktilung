@@ -1,0 +1,196 @@
+{
+  "seo": {
+    "title": "Batik Tilung Palangka Raya | Batik Couple dan Batik Kalteng",
+    "description": "Batik Tilung Palangka Raya: batik couple, batik Dayak, batik kerja, dan batik khas Kalteng berdesain kekinian. Chat WhatsApp untuk tanya model dan ukuran.",
+    "socialTitle": "Batik Tilung | Batik Couple dan Batik Kalteng",
+    "socialDescription": "Batik couple, batik Dayak, dan batik khas Kalteng di Palangka Raya. Datang ke toko atau tanya lewat WhatsApp."
+  },
+  "businessName": "Batik Tilung",
+  "logo": {
+    "image": "/assets/batik-tilung-logo.jpg",
+    "alt": "Logo Batik Tilung dengan ornamen khas Kalimantan",
+    "width": 150,
+    "position": "left"
+  },
+  "navigation": [
+    { "label": "Koleksi", "href": "#koleksi" },
+    { "label": "Ulasan", "href": "#ulasan" },
+    { "label": "Cara Belanja", "href": "#cara" },
+    { "label": "Lokasi", "href": "#lokasi" },
+    { "label": "FAQ", "href": "#faq" }
+  ],
+  "headerAction": {
+    "label": "Chat WhatsApp",
+    "message": "Halo Batik Tilung, saya ingin tanya koleksi batik."
+  },
+  "contact": {
+    "whatsappNumber": "6281226218777",
+    "whatsappMessage": "Halo Batik Tilung, saya ingin tanya koleksi batik."
+  },
+  "hero": {
+    "eyebrow": "Palangka Raya · Kalimantan Tengah",
+    "title": "Batik Couple dan Batik Khas Kalteng di Palangka Raya",
+    "description": "Batik Tilung menyediakan batik couple, batik Dayak, dan batik khas Kalteng berdesain kekinian, dengan bahan premium dan harga terjangkau. Datang ke toko, atau tanya model dan ukuran lewat WhatsApp.",
+    "primaryLabel": "Chat WhatsApp Sekarang",
+    "secondaryLabel": "Lihat Lokasi Toko",
+    "secondaryHref": "#lokasi",
+    "facts": [
+      "Toko Pusat Batik Couple",
+      "Jl. Temanggung Tilung No. 151, Palangka Raya",
+      "Instagram @batiktilung"
+    ],
+    "image": "/assets/toko-batik-tilung.jpg",
+    "imageAlt": "Tampak depan toko Batik Tilung di Palangka Raya dengan koleksi busana batik di etalase",
+    "imageCaption": "Toko Batik Tilung, samping Cip Petshop"
+  },
+  "sections": [
+    {
+      "_block": "collection",
+      "eyebrow": "Koleksi",
+      "title": "Batik untuk pasangan, kerja, dan acara",
+      "description": "Setiap model berbeda stok, warna, dan ukuran. Tanyakan lewat WhatsApp sebelum datang.",
+      "features": [
+        "Bahan batik premium",
+        "Harga terjangkau",
+        "Pelayanan ramah",
+        "Motif khas Kalteng, desain kekinian"
+      ],
+      "items": [
+        {
+          "title": "Batik Couple",
+          "description": "Seragam pasangan untuk kondangan, foto, atau acara keluarga. Sebutkan ukuran dan warnanya, kami carikan yang cocok.",
+          "linkLabel": "Tanya batik couple →",
+          "message": "Halo Batik Tilung, saya ingin tanya batik couple."
+        },
+        {
+          "title": "Batik Dayak dan Kalteng",
+          "description": "Motif khas Kalimantan Tengah dan Dayak, dari kain hingga busana jadi.",
+          "linkLabel": "Tanya batik Dayak →",
+          "message": "Halo Batik Tilung, saya ingin tanya batik Dayak dan Kalteng."
+        },
+        {
+          "title": "Batik Kekinian",
+          "description": "Motif Kalteng dengan potongan dan desain masa kini, untuk Anda yang ingin tampil beda.",
+          "linkLabel": "Tanya batik kekinian →",
+          "message": "Halo Batik Tilung, saya ingin tanya batik kekinian."
+        },
+        {
+          "title": "Batik Kerja",
+          "description": "Batik untuk seragam kantor atau dipakai harian, dengan bahan yang nyaman.",
+          "linkLabel": "Tanya batik kerja →",
+          "message": "Halo Batik Tilung, saya ingin tanya batik kerja."
+        }
+      ]
+    },
+    {
+      "_block": "reviews",
+      "eyebrow": "Ulasan pelanggan",
+      "title": "Kata mereka yang sudah belanja",
+      "items": [
+        {
+          "quote": "“Suka belanja ditoko ini, amanah dan bahan batiknya premium semua”",
+          "author": "Yun Angelica · Ulasan Google"
+        },
+        {
+          "quote": "“Kualitas bagus dan bahan nyaman karena terbuat dari bahan rayon yang dapat menyerap keringat, bahan halus dan tidak nerawang.”",
+          "author": "Tita Azahra Kamila Anwar · Ulasan Google"
+        },
+        {
+          "quote": "“Untuk harga sangat terjangkau. Bahan baju cowo adem dan tidak nerawang, untuk bahan baju cewe bagus kainnya adem pas di badan dan modelnya elegan.”",
+          "author": "Priska Damayanti · Ulasan Google"
+        },
+        {
+          "quote": "“Sesuai dengan gambar, ukurannya juga pas, modelnya ga pasaran, warnanya cantik banget sesuai ekspektasi.”",
+          "author": "Nur Ridhayah · Ulasan Google"
+        }
+      ]
+    },
+    {
+      "_block": "steps",
+      "eyebrow": "Cara belanja",
+      "title": "Tiga langkah, tanpa ribet",
+      "items": [
+        {
+          "title": "Chat WhatsApp",
+          "description": "Tulis jenis busana, ukuran, dan acaranya. Kirim foto referensi kalau ada."
+        },
+        {
+          "title": "Pilih model",
+          "description": "Kami balas dengan pilihan yang tersedia, lengkap dengan ukuran dan warna."
+        },
+        {
+          "title": "Datang ke toko",
+          "description": "Coba langsung di Jl. Temanggung Tilung No. 151, lalu bawa pulang pilihan Anda."
+        }
+      ]
+    },
+    {
+      "_block": "location",
+      "eyebrow": "Lokasi dan kontak",
+      "title": "Kunjungi Batik Tilung",
+      "address": "Jl. Temanggung Tilung No. 151, Menteng, Kec. Jekan Raya, Kota Palangka Raya, Kalimantan Tengah 73112",
+      "mapsLabel": "Buka di Google Maps",
+      "mapsUrl": "https://maps.app.goo.gl/sHAVcU8iYf5WdDtKA",
+      "contacts": [
+        {
+          "value": "0812-2621-8777",
+          "label": "WhatsApp",
+          "href": "whatsapp"
+        },
+        {
+          "value": "@batiktilung",
+          "label": "Instagram",
+          "href": "https://www.instagram.com/batiktilung"
+        }
+      ]
+    },
+    {
+      "_block": "faq",
+      "eyebrow": "Pertanyaan umum",
+      "title": "Sebelum Anda datang",
+      "items": [
+        {
+          "question": "Di mana lokasi toko Batik Tilung?",
+          "answer": "Jl. Temanggung Tilung No. 151, Menteng, Kec. Jekan Raya, Kota Palangka Raya, Kalimantan Tengah 73112."
+        },
+        {
+          "question": "Bagaimana cara tanya model, ukuran, dan harga?",
+          "answer": "Chat WhatsApp ke 0812-2621-8777. Sebutkan jenis busana, ukuran, dan acaranya, atau kirim foto referensi."
+        },
+        {
+          "question": "Apa saja yang dijual di Batik Tilung?",
+          "answer": "Batik couple, batik Dayak, batik khas Kalteng berdesain kekinian, dan batik kerja."
+        },
+        {
+          "question": "Boleh lihat dan coba dulu di toko?",
+          "answer": "Boleh. Datang langsung ke toko, atau tanya ketersediaan model lewat WhatsApp sebelum berangkat."
+        }
+      ]
+    },
+    {
+      "_block": "callout",
+      "eyebrow": "Batik Tilung",
+      "title": "Cari batik couple atau batik Kalteng?",
+      "description": "Tanya dulu lewat WhatsApp. Kami bantu pilihkan model dan ukuran yang cocok.",
+      "buttonLabel": "Chat WhatsApp Sekarang",
+      "message": "Halo Batik Tilung, saya ingin tanya koleksi batik."
+    }
+  ],
+  "footer": {
+    "copyright": "© 2026 Batik Tilung · Toko Pusat Batik Couple",
+    "instagramLabel": "@batiktilung",
+    "instagramUrl": "https://www.instagram.com/batiktilung"
+  },
+  "bottomBar": {
+    "whatsappLabel": "Chat WhatsApp",
+    "locationLabel": "Lokasi"
+  },
+  "qrPromo": {
+    "eyebrow": "Khusus pengunjung QR",
+    "title": "Terima kasih sudah belanja!",
+    "description": "Isi data transaksi untuk klaim souvenir atau potongan harga. Setelah data berhasil dikirim, tab hasil akan membuka Google Review. Ulasan bersifat sukarela dan bukan syarat promo.",
+    "privacy": "Jika belum login, Google akan meminta Anda login. Tab form ini tetap terbuka dan data pelanggan hanya dikirim ke spreadsheet.",
+    "submitLabel": "Kirim data & buka Google Review",
+    "reviewLabel": "Buka Google Review"
+  }
+}
