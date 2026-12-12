@@ -398,19 +398,57 @@
         setText('[data-site-qr-privacy]', content.qrPromo.privacy);
         setText('.qr-submit', content.qrPromo.submitLabel);
         setText('[data-site-qr-review]', content.qrPromo.reviewLabel);
+        setText('[data-site-qr-sales-label]', content.qrPromo.salesLabel);
+        setText('[data-site-qr-customer-name-label]', content.qrPromo.customerNameLabel);
+        setText('[data-site-qr-customer-number-label]', content.qrPromo.customerNumberLabel);
+        setText('[data-site-qr-product-count-label]', content.qrPromo.productCountLabel);
+        setText('[data-site-qr-visit-count-label]', content.qrPromo.visitCountLabel);
+        setText('[data-site-qr-total-spend-label]', content.qrPromo.totalSpendLabel);
+
+        const salesSelect = document.querySelector('[name="salesName"]');
+        if (salesSelect && Array.isArray(content.qrPromo.salesNames)) {
+            const previousSelection = salesSelect.value;
+            const hasPreviousSelection = content.qrPromo.salesNames.indexOf(previousSelection) !== -1;
+            salesSelect.replaceChildren();
+            const placeholder = document.createElement('option');
+            placeholder.value = '';
+            placeholder.disabled = true;
+            placeholder.selected = !hasPreviousSelection;
+            placeholder.textContent = content.qrPromo.salesPlaceholder || 'Pilih nama sales';
+            salesSelect.appendChild(placeholder);
+            content.qrPromo.salesNames.forEach(function (name) {
+                if (typeof name !== 'string' || !name.trim()) {
+                    return;
+                }
+                const option = document.createElement('option');
+                option.value = name;
+                option.textContent = name;
+                option.selected = hasPreviousSelection && name === previousSelection;
+                salesSelect.appendChild(option);
+            });
+        }
     }
 
     document.addEventListener('DOMContentLoaded', function () {
-        fetch('/content/site.json', { cache: 'no-cache' })
+        fetch('/api/site', { cache: 'no-cache' })
             .then(function (response) {
                 if (!response.ok) {
                     throw new Error('HTTP ' + response.status + ' saat memuat konten website.');
                 }
                 return response.json();
             })
+            .catch(function (error) {
+                console.warn('Backend konten belum tersedia; mencoba konten bawaan.', error);
+                return fetch('/content/site.json', { cache: 'no-cache' }).then(function (response) {
+                    if (!response.ok) {
+                        throw new Error('HTTP ' + response.status + ' saat memuat konten bawaan.');
+                    }
+                    return response.json();
+                });
+            })
             .then(applyContent)
             .catch(function (error) {
-                console.error('Konten website gagal dimuat; menampilkan konten bawaan.', error);
+                console.error('Konten website gagal dimuat; menampilkan konten HTML bawaan.', error);
             });
     });
 })();

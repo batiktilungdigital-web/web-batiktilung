@@ -287,7 +287,7 @@
         <p class="qr-intro" data-site-qr-description>Isi data transaksi untuk klaim souvenir atau potongan harga. Setelah data berhasil dikirim, tab hasil akan membuka Google Review. Ulasan bersifat sukarela dan bukan syarat promo.</p>
         <form class="qr-form" id="customer-form" method="post" target="sheet-submit-frame">
             <label>
-                Nama Sales
+                <span data-site-qr-sales-label>Nama Sales</span>
                 <select name="salesName" required>
                     <option value="" selected disabled>Pilih nama sales</option>
                     <option>Annur</option>
@@ -301,23 +301,23 @@
                 </select>
             </label>
             <label>
-                Nama Pelanggan
+                <span data-site-qr-customer-name-label>Nama Pelanggan</span>
                 <input name="customerName" type="text" autocomplete="name" maxlength="120" required>
             </label>
             <label>
-                No. Pelanggan
+                <span data-site-qr-customer-number-label>No. Pelanggan</span>
                 <input name="customerNumber" type="text" inputmode="numeric" pattern="[0-9]+" maxlength="30" autocomplete="off" required>
             </label>
             <label>
-                Berapa pcs produk yang dibeli?
+                <span data-site-qr-product-count-label>Berapa pcs produk yang dibeli?</span>
                 <input name="productCount" type="text" inputmode="numeric" pattern="[0-9]+" maxlength="6" required>
             </label>
             <label>
-                Sudah berapa kali belanja di Batik Tilung?
+                <span data-site-qr-visit-count-label>Sudah berapa kali belanja di Batik Tilung?</span>
                 <input name="visitCount" type="text" inputmode="numeric" pattern="[0-9]+" maxlength="6" required>
             </label>
             <label>
-                Total Belanja (Rp)
+                <span data-site-qr-total-spend-label>Total Belanja (Rp)</span>
                 <input name="totalSpend" type="text" inputmode="numeric" pattern="[0-9.]*" autocomplete="off" required>
             </label>
 

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Admin Website | Batik Tilung</title>
+    <link rel="stylesheet" href="/admin/admin.css">
+    <script src="/admin/admin.js" defer></script>
+</head>
+<body>
+    <main class="admin-shell">
+        <header class="admin-header">
+            <div>
+                <p class="admin-eyebrow">Batik Tilung</p>
+                <h1>Pengaturan Website</h1>
+                <p class="admin-lead">Atur tulisan, gambar, dan susunan blok tanpa mengubah kode.</p>
+            </div>
+            <div class="admin-header-actions">
+                <a class="admin-button admin-button-light" href="/">Lihat website</a>
+                <a class="admin-button admin-button-light" href="/cdn-cgi/access/logout">Keluar</a>
+            </div>
+        </header>
+
+        <section class="admin-notice" id="admin-status" role="status" aria-live="polite">
+            Memeriksa akses dan memuat konten...
+        </section>
+
+        <section class="admin-toolbar" aria-label="Aksi pengaturan">
+            <p id="admin-identity"></p>
+            <div class="admin-toolbar-actions">
+                <button class="admin-button admin-button-light" id="reload-content" type="button">Muat ulang</button>
+                <button class="admin-button admin-button-primary" id="save-content" type="button" disabled>Simpan perubahan</button>
+            </div>
+        </section>
+
+        <form id="site-editor" class="admin-editor"></form>
+
+        <footer class="admin-footer">
+            Gambar baru disimpan ke penyimpanan Cloudflare. Perubahan konten akan langsung dipakai halaman utama.
+        </footer>
+    </main>
+</body>
+</html>

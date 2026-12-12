@@ -191,6 +191,23 @@
     "description": "Isi data transaksi untuk klaim souvenir atau potongan harga. Setelah data berhasil dikirim, tab hasil akan membuka Google Review. Ulasan bersifat sukarela dan bukan syarat promo.",
     "privacy": "Jika belum login, Google akan meminta Anda login. Tab form ini tetap terbuka dan data pelanggan hanya dikirim ke spreadsheet.",
     "submitLabel": "Kirim data & buka Google Review",
-    "reviewLabel": "Buka Google Review"
+    "reviewLabel": "Buka Google Review",
+    "salesPlaceholder": "Pilih nama sales",
+    "salesNames": [
+      "Annur",
+      "Aviena",
+      "Dea",
+      "Mayar",
+      "Karli",
+      "Selma",
+      "Yermima",
+      "Yuni"
+    ],
+    "salesLabel": "Nama Sales",
+    "customerNameLabel": "Nama Pelanggan",
+    "customerNumberLabel": "No. Pelanggan",
+    "productCountLabel": "Berapa pcs produk yang dibeli?",
+    "visitCountLabel": "Sudah berapa kali belanja di Batik Tilung?",
+    "totalSpendLabel": "Total Belanja (Rp)"
   }
 }
