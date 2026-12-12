@@ -2,21 +2,20 @@
 
 Panel berada di `/admin/`. Situs menggunakan Cloudflare Worker dengan static assets di `public/`; `wrangler.jsonc` menghubungkan D1, R2, dan route API. Deploy dengan `npx wrangler deploy --config wrangler.jsonc`, bukan uploader aset langsung.
 
-## 1. Buat database konten
+## 1. Siapkan penyimpanan gambar
 
-1. Deploy Worker dari repo. Konfigurasi `wrangler.jsonc` meminta D1 bernama `tesweb-content` dengan binding `SITE_CONTENT_DB`; Wrangler akan mencoba membuat resource tersebut.
+1. Aktifkan R2 dari Cloudflare Dashboard jika belum aktif. Aktivasi mungkin meminta metode pembayaran.
+2. Buat bucket bernama `tesweb-media` di R2. Binding `SITE_MEDIA` di `wrangler.jsonc` sudah menunjuk ke bucket tersebut.
+
+Upload menerima JPG, PNG, atau WebP sampai 8 MB. Gambar yang tersimpan akan tersedia melalui URL `/media/...`.
+
+## 2. Deploy Worker dan siapkan database konten
+
+1. Dari folder proyek, jalankan `npx wrangler deploy --config wrangler.jsonc`. Jangan gunakan uploader aset langsung.
 2. Setelah database tersedia, jalankan `npx wrangler d1 migrations apply tesweb-content --remote` dari terminal yang sudah login ke Cloudflare. Alternatifnya, jalankan isi [`migrations/0001_site_content.sql`](./migrations/0001_site_content.sql) di D1 Console.
 3. Jika akun tidak mengizinkan Wrangler membuat D1 otomatis, buat database di Cloudflare Dashboard, lalu tambahkan `database_id` yang diberikan pada binding `SITE_CONTENT_DB` di `wrangler.jsonc`.
 
 Konten awal otomatis dibaca dari `public/content/site.json`. Setelah pertama kali disimpan dari `/admin/`, salinan yang tersimpan di D1 menjadi sumber konten aktif.
-
-## 2. Siapkan penyimpanan gambar
-
-1. Aktifkan R2 dari Cloudflare Dashboard jika belum aktif. Aktivasi mungkin meminta metode pembayaran.
-2. Buat bucket bernama `tesweb-media` di R2. Binding `SITE_MEDIA` di `wrangler.jsonc` sudah menunjuk ke bucket tersebut.
-3. Deploy ulang Worker dengan `npx wrangler deploy --config wrangler.jsonc`.
-
-Upload menerima JPG, PNG, atau WebP sampai 8 MB. Gambar yang tersimpan akan tersedia melalui URL `/media/...`.
 
 ## 3. Lindungi panel dengan Cloudflare Access
 
